@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+
 import { ViewState } from '../../types/index.ts';
 
 interface TransferReceiptViewProps {

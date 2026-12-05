@@ -11,7 +11,6 @@ interface HomeViewProps {
   onQuickNotify: (msg: string) => void;
   onSelectAccount?: (accountId: string) => void;
 }
-
 export const HomeView: React.FC<HomeViewProps> = ({
   accounts,
   transactions,
